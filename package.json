@@ -12,22 +12,31 @@
   "dependencies": {
     "@studio-freight/react-lenis": "^0.0.47",
     "clsx": "^2.1.0",
-    "framer-motion": "^11.0.0",
+    "framer-motion": "^12.43.0",
     "gsap": "^3.15.0",
-    "next": "14.2.0",
+    "next": "15.5.29",
     "next-themes": "^0.3.0",
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
     "three": "^0.186.0"
   },
   "devDependencies": {
     "@types/node": "^20.0.0",
-    "@types/react": "^18.2.0",
-    "@types/react-dom": "^18.2.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
     "@types/three": "^0.186.0",
     "autoprefixer": "^10.4.0",
-    "postcss": "^8.4.0",
+    "postcss": "^8.5.34",
     "tailwindcss": "^3.4.0",
     "typescript": "^5.0.0"
+  },
+  "overrides": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "next": {
+      "postcss": "^8.5.34"
+    }
   }
 }

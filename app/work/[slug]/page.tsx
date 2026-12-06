@@ -12,8 +12,9 @@ export function generateStaticParams() {
   return caseStudies.map((study) => ({ slug: study.id }));
 }
 
-export function generateMetadata({ params }: { params: { slug: string } }) {
-  const study = caseStudies.find((c) => c.id === params.slug);
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const study = caseStudies.find((c) => c.id === slug);
   if (!study) return {};
   return {
     title: study.company,
@@ -21,8 +22,9 @@ export function generateMetadata({ params }: { params: { slug: string } }) {
   };
 }
 
-export default function WorkDetailPage({ params }: { params: { slug: string } }) {
-  const study = caseStudies.find((c) => c.id === params.slug);
+export default async function WorkDetailPage({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const study = caseStudies.find((c) => c.id === slug);
   if (!study) notFound();
 
   return <WorkDetailView study={study} />;
