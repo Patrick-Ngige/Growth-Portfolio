@@ -610,6 +610,34 @@ export const caseStudies: CaseStudy[] = [
     tags: ['Enterprise', 'CMS', 'Statamic', 'jQuery', 'Banking'],
   },
   {
+    id: 'ramco-group',
+    company: 'Ramco Group',
+    industry: 'Enterprise / Multi-Sector Conglomerate',
+    category: 'web',
+    metricValue: '40+',
+    metricLabel: 'Companies Unified in One Site',
+    context:
+      'As part of the Creative Edge / FCB Nairobi team, alongside a fellow backend developer: Ramco Group\'s website (ramco-group.com), representing a conglomerate of 40+ companies across 6 sectors and 4 East African countries, plus the knowledge architecture behind Marco, the group\'s AI chatbot.',
+    challenge:
+      'A conglomerate spanning Building Materials, Print & Packaging, Manufacturing, Office & IT Distribution, Services & Trading, and Property needed one coherent site to represent 40+ individual companies, and an AI assistant (Marco) that could actually surface relevant information across all of them instead of answering from a single company\'s knowledge base at a time.',
+    approach:
+      'Built the company directory, About Us, and Resources pages in WordPress with Elementor, plus updates across the home page, header, and footer. For Marco, designed a many-to-many relationship structure connecting each company\'s knowledge base, so a single user query pulls relevant information across multiple companies rather than being siloed to one.',
+    result:
+      'Shipped and live, giving a 75-year, 40-company group a single coherent web presence and a chatbot that can actually answer questions that span the group, not just one subsidiary.',
+    technicalExecution: [
+      'Built company directory, About Us, and Resources pages in WordPress with Elementor',
+      'Implemented updates to the home page, header, and footer',
+      'Designed a many-to-many knowledge-base relationship structure for Marco (the group\'s AI chatbot) so queries surface relevant results across multiple companies',
+    ],
+    images: [
+      '/images/work/ramco-group/ramco-group-home.jpg',
+      '/images/work/ramco-group/ramco-group-about.jpg',
+      '/images/work/ramco-group/ramco-group-companies.jpg',
+      '/images/work/ramco-group/ramco-group-resources.jpg',
+    ],
+    tags: ['Enterprise', 'CMS', 'WordPress', 'Elementor', 'AI'],
+  },
+  {
     id: 'sentinel-ai',
     company: 'Sentinel-AI (personal project, solo product)',
     industry: 'AI Security',
